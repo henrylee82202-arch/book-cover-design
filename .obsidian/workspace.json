@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/scope.md",
+                "file": "docs/retrospective.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "scope"
+              "title": "retrospective"
             }
           }
         ],
@@ -114,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/scope.md",
+                "file": "docs/retrospective.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "docs/scope.md",
+                "file": "docs/retrospective.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "docs/scope.md",
+                "file": "docs/retrospective.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -205,14 +205,14 @@
   },
   "active": "771a6b10c09d878d",
   "lastOpenFiles": [
-    "docs/plan.md",
     "README.md",
+    "docs/retrospective.md",
+    "docs/scope.md",
+    "docs/plan.md",
     "style.css",
     "about.html",
     "index.html",
     "docs.md",
-    "docs/scope.md",
-    "docs/retrospective.md",
     "file:/Users/whimsical/Downloads/scope-1.md",
     "file:/Users/whimsical/Documents/My_Project_Assingment/My_Project_Assingment.zip/scope.md",
     "Welcome.md",

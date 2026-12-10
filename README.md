@@ -1,11 +1,11 @@
 
 # Project Statement
 
-This project 
+This website was created to show off and explore my interest in book covers by giving them categories and entries that explicate their respective themes.
 
 ## Live Website
 
-Website link will be added after publication.
+[Visit the Website](https://henrylee82202-arch.github.io/book-cover-design/index.html)
 
 ## Project Documentation
 
