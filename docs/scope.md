@@ -8,13 +8,27 @@ The intended target audience for my project is for beginner readers who are just
 
 ## Description
 
-The project will be a two-page website, one page about book cover designs, the other page a written reflection on what went well, wrong, and what I'd do differently if I had to do the project from scratch.
+The project will be a two-page website, with one page dedicated to book cover designs and thoughts and relevant information on the books, and the second page will explain the project's background, why this topic matters, and the goals of the project.
+
+A separate written retrospective will be included in  `docs/retrospective.md`, reflecting on what went well, what went wrong, and what I would do differently if I were to complete the project again.
 
 ### website details
 
-- index.html- The homepage, coded in this file, design a list of categories for the screen, which are Comic book style, Coquette, Literary, Photographic, Pop art, Surreal, and Symbolic.
-- about.html- This is a second page, which includes the project purpose statement and explain the index.html page to the reader, E.G. why I chose those particular designs, typefaces, colors, compositions, and structure.
-- style.css- this is an external stylesheet to apply a standard design to both HTML pages.
+- index.html- Homepage featuring the book cover categories, which are Comic book style, Coquette, Literary, Photographic, Pop art, Surreal, and Symbolic; it will also include images and descriptions of books.
+
+- about.html- Secondary page explaining the background and goal of the project, as well as a brief explanation of why I chose the topic.
+
+- style.css- External stylesheet to apply a consistent design to both HTML pages.
+
+- README.md- Repository introduction with links to the website and documents.
+
+- `docs/scope.md`- Detailed project scope statement.
+
+- `docs/plan.md`- TAME risk analysis and Work Breakdown Structure.
+
+- `docs/retrospective.md`- Reflection on the process of making the project.
+
+
 
 ## Desired Results
 
@@ -25,9 +39,7 @@ The project should have:
 - Fun-to-read descriptions and thoughts on cover art.
 - High quality images of covers.
 - Appropriate text sizes.
-- A gallery showing book covers that represent different styles with a wikilink to their category.
 - Accurate, up-to date information on each book.
-- Every page must carry links to different editions of that cover.
 
 ## Exclusions
 
@@ -44,11 +56,11 @@ The project will not have:
 
 ## Constraints
 
-| Constraint | Description |
-|---|---|
-| Time | Two day development period until the December 9th deadline restricts the amount of content and functionality. |
-| Budget | 0 $, due to the free software and hosting services with which I built this project. |
-| Quality | Website must have consistent styling, readable content, and functional navigation despite time limit. |
+| Constraint | Description                                                                                           |
+| ---------- | ----------------------------------------------------------------------------------------------------- |
+| Time       | Two day development deadline (Dec. 8-9) restricts the amount of content and functionality.            |
+| Budget     | 0 $, due to the free software and hosting services with which I built this project.                   |
+| Quality    | Website must have consistent styling, readable content, and functional navigation despite time limit. |
 
 
 ## Assumptions

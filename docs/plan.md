@@ -2,12 +2,12 @@
 
 ## TAME Risk Analysis
 
-| Risks                                                     | TAME      | Planned Response                                                                                           |     |
-| --------------------------------------------------------- | --------- | ---------------------------------------------------------------------------------------------------------- | --- |
-| Server hosting                                            | Transfer  | Use GitHub for infrastructure.                                                                             |     |
-| Limited development resources                             | Accept    | Limit the scope/amount of content.                                                                         |     |
-| Broken hyperlinks, images or out-of-date coding on Github | Mitigate  | Test all links and file paths. Make sure all Github coding is up-to-date (this caused issues in the past). |     |
-| Complex functionality                                     | Eliminate | Keep all code relevant to purposes. Minimal embellishment.                                                 |     |
+| Risks                          | TAME      | Planned Response                                                                                            |     |
+| ------------------------------ | --------- | ----------------------------------------------------------------------------------------------------------- | --- |
+| Server hosting                 | Transfer  | Use GitHub for infrastructure.                                                                              |     |
+| Limited development resources  | Accept    | Limit the amount of books to one per category. Cut out extraneous features like the photo gallery.          |     |
+| Broken links and images        | Mitigate  | Store all images on computer and test them before and after publishing. Also test all links and file paths. |     |
+| Gratuitious website complexity | Eliminate | Exclude search bar, filtering, accounts.                                                                    |     |
 
 ## Work Breakdown Structure (task schedule)
 

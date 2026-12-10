@@ -71,3 +71,43 @@ img {
     max-width: 100%;
     height: auto;
 }
+
+/* Individual book entries */
+
+.book-entry {
+    background-color: #f7e9ee;
+    border: 1px solid #a5767d;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 25px 0;
+    display: flow-root;
+}
+
+.book-cover {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    float: left;
+    margin-right: 25px;
+    margin-bottom: 15px;
+}
+
+.book-entry h4 {
+    font-size: 22px;
+    color: #814c58;
+}
+
+.book-entry h5 {
+    font-size: 18px;
+    color: #814c58;
+    margin-bottom: 5px;
+}
+
+.book-entry p {
+    color: #50313a;
+    line-height: 1.6;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
